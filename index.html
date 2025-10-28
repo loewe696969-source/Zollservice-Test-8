@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoll Experten - Startseite</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Zoll Experten</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Startseite</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="leistungen.html">Leistungen</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ueber-uns.html">Über uns</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galerie.html">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontakt.html">Kontakt</a>
+                    </li>
+                </ul>
+                <a href="kontakt.html" class="btn btn-primary ms-3">Jetzt anfragen</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="carousel-wrapper mt-4">
+        <div id="zollCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#zollCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#zollCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#zollCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#zollCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#zollCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                <button type="button" data-bs-target="#zollCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                <button type="button" data-bs-target="#zollCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
+                <button type="button" data-bs-target="#zollCarousel" data-bs-slide-to="7" aria-label="Slide 8"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active"><img src="bild1.png" class="d-block w-100" alt="Zollabwicklung am Hafen"></div>
+                <div class="carousel-item"><img src="Bild2.jpg" class="d-block w-100" alt="Containerverladung"></div>
+                <div class="carousel-item"><img src="Bild3.jpg" class="d-block w-100" alt="LKW am Zollschalter"></div>
+                <div class="carousel-item"><img src="logistikberatung2.jpg" class="d-block w-100" alt="Dokumentenprüfung"></div>
+                <div class="carousel-item"><img src="Dokumente.jpg" class="d-block w-100" alt="Lagerhalle"></div>
+                <div class="carousel-item"><img src="dokumentenmanagment.jpg" class="d-block w-100" alt="Zollstempel"></div>
+                <div class="carousel-item"><img src="zollabwicklung2.jpg" class="d-block w-100" alt="Globale Logistik"></div>
+                <div class="carousel-item"><img src="zollabwicklung3.jpg" class="d-block w-100" alt="Teamarbeit im Büro"></div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#zollCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Zurück</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#zollCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Weiter</span>
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <div class="container my-5">
+            <h1 class="text-center text-dark">Willkommen bei Ihrem Zoll-Experten</h1>
+            <p class="lead text-center text-secondary">Ihr starker Partner für reibungslose Importe und Exporte.</p>
+
+            <div class="row my-5">
+                <div class="col-lg-6">
+                    <h2 class="text-danger">Über 20 Jahre Erfahrung</h2>
+                    <p>Mit fundiertem Wissen und jahrelanger Erfahrung navigieren wir sicher durch das komplexe Zollrecht. Wir garantieren Compliance und minimieren Ihr Risiko bei grenzüberschreitenden Geschäften.</p>
+                    <a href="ueber-uns.html" class="btn btn-primary">Mehr über uns</a>
+                </div>
+
+                <div class="col-lg-6 d-flex justify-content-center align-items-center">
+                    <div class="cube-container">
+                        <div class="cube">
+                            <div class="face front">Import</div>
+                            <div class="face back">Export</div>
+                            <div class="face right">Compliance</div>
+                            <div class="face left">Logistik</div>
+                            <div class="face top">Beratung</div>
+                            <div class="face bottom">Schulungen</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        &copy; 2025 Zoll Experten. Alle Rechte vorbehalten.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>
